@@ -1,0 +1,15 @@
+```python
+import random
+
+tasks = ["Do the laundry", "Buy groceries", "Call mom", "Clean the house"]
+random_task = random.choice(tasks)
+
+if random_task == "Do the laundry":
+    print("Don't forget to separate whites and colors!")
+elif random_task == "Buy groceries":
+    print("Remember to get milk and eggs.")
+elif random_task == "Call mom":
+    print("She's been waiting for your call.")
+else:
+    print("Time to declutter and organize.")
+```
